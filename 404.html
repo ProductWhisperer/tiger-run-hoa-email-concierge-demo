@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Email Concierge · Tiger Run HOA</title>
+    <script>(function (l) {
+  var parts = l.pathname.split('/')
+  var keep = parts[1] === 'tiger-run-hoa-email-concierge-demo' ? 1 : 0
+  var rest = parts.slice(1 + keep).filter(function (segment) {
+    return segment && segment !== 'index.html'
+  })
+  if (!rest.length) return
+  l.replace(
+    l.protocol + '//' + l.hostname + (l.port ? ':' + l.port : '') +
+    parts.slice(0, 1 + keep).join('/') + '/?/' +
+    rest.join('/').replace(/&/g, '~and~') +
+    (l.search ? '&' + l.search.slice(1).replace(/&/g, '~and~') : '') +
+    l.hash
+  )
+})(window.location)</script>
+  </head>
+  <body></body>
+</html>
